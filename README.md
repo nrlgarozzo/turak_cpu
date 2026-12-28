@@ -22,7 +22,13 @@ meant as an early deliverable from which lessons can be learned.
 
 **quick-start** 
 
-
+1) write a
+2) in a testbench within a separate 'always' block, create a timing relationship similar to the one shown below for clock, phi_m, and phi_s.
+   <img width="766" height="195" alt="image" src="https://github.com/user-attachments/assets/e612095d-46b5-4706-88ec-78ab1f8b8c35" />
+   phi_m (phi_s) controls the opening/closing of the master (slave) latch within the dflipflop. the main requirements are that there should be some buffer time between the slave closing (opening) and master opening (closing) in order to avoid zero-delay timing issues; and that the overall period should be equal to that of the clock's period. shown above are timing relationships for clock period of 2ns.
+3) in a testbench, load the program, one instruction at a time, into an instance of the memory module (regmem file)
+4) wire the cpu's ports to the memory's ports as described in comments of the cpusim file
+5) 
 
 **next steps**
 

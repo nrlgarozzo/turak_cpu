@@ -2,7 +2,7 @@
 
 **objective**
 
-the aim of this project is to get a a thorough understanding of rtl design and verification of a cpu. the final deliverable will be a risc-v 5-stage pipelined processor (base integer 32-bit with the zicsr extension and a user and machine modes) which is coded onto an fpga. the fast-track deliverable will be a custom-architecture (mips-inspired) 7-instruction single-cycle processor which can run a while-loop. 
+the aim of this project is to get an understanding of rtl design and verification of a cpu. the final deliverable will be a risc-v 5-stage pipelined processor (base integer 32-bit with the zicsr extension and a user and machine modes) which is coded onto an fpga. the fast-track deliverable will be a custom-architecture (mips-inspired) 7-instruction single-cycle processor which can run a while-loop. 
 
 **project timeline**
 

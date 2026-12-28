@@ -1,10 +1,10 @@
 //mycpu is the CPU module that should be tested
 
 //user-accessible controls:
-//clock: 
-//phi_m:
-//phi_s:
-//execute: sets cpu's x0 register to 0
+//clock: controls non-flipflop counting
+//phi_m: controls master-side timing in flipflop
+//phi_s: controls slave-side timing in flipflop
+//execute: begins execution of program in memory (suggested use: boot cpu first with execute=0; then, set execute=1 to run the program)
 //boot: sets cpu's x0 register to 0
 //mem1: memory read port which outputs to the program counter
 //mem0: memory read port which outputs to the register

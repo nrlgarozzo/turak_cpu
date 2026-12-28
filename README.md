@@ -28,7 +28,7 @@ meant as an early deliverable from which lessons can be learned.
 phi_m (phi_s) controls the opening/closing of the master (slave) latch within the dflipflop. the main requirements are that there should be some buffer time between the slave closing (opening) and master opening (closing) in order to avoid zero-delay timing issues; and that the overall period should be equal to that of the clock's period. shown above are timing relationships for clock period of 2ns.
 3) in a testbench, load the program, one instruction at a time, into an instance of the memory module (regmem file).
 4) wire the cpu's ports to the memory's ports as described in comments of the cpusim file
-5) initialize with the following settings (assuming you immediately want to boot the cpu):
+5) initialize with the following settings (assuming you immediately want to boot the cpu):  
    <img width="162" height="122" alt="image" src="https://github.com/user-attachments/assets/2ba4c9be-b658-4803-8f2f-3fee2df60ffb" />
 6) after at least one cycle, set execute=1; cpu will begin executing the program.
 

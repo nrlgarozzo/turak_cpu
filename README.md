@@ -8,7 +8,7 @@ the aim of this project is to get a a thorough understanding of rtl design and v
 
 exact dates are shown for complete stages. planned dates are shown for upcoming and in progress stages.
 
-fast-track (complete): 10/29/26 - 12/14/26
+fast-track (complete): 10/29/26 - 12/14/26 \n
 test-suite (in progress): 12/26/26 - 01/04/26
 risc-v cpu rtl draft (in progress): 12/17/26 - 01/17/26
 risc-v cpu testing (in progress): 01/17/26 - 01/29/26

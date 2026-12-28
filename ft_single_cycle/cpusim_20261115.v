@@ -1,3 +1,22 @@
+//mycpu is the CPU module that should be tested
+
+//user-accessible controls:
+//clock: 
+//phi_m:
+//phi_s:
+//execute: sets cpu's x0 register to 0
+//boot: sets cpu's x0 register to 0
+//mem1: memory read port which outputs to the program counter
+//mem0: memory read port which outputs to the register
+
+//user-visible outputs:
+//read1: memory's write port
+//mem_rw: read/write controls for the memory's 2 read and 1 write ports
+//mem_addr_pc: address in memory of the instruction (given as 32'b0 as input on the very first cycle)
+//mem_addr_mem0: address in memory of data to be read to register 
+//mem_addr_write: address in memory to which data will be written to from register
+
+
 module mycpu (
     input clock,
     input phi_m,
@@ -177,6 +196,3 @@ module mycpu (
 
 
 endmodule
-
-
-//to do: write testbench for cpusim and debug
